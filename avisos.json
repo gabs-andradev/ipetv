@@ -1,0 +1,11 @@
+{
+  "avisos": [
+    {
+      "id": "boas-vindas",
+      "titulo": "Bem-vindo ao IpêTV!",
+      "mensagem": "Obrigado por instalar.",
+      "inicio": "2026-12-01",
+      "fim": "2027-01-31"
+    }
+  ]
+}
